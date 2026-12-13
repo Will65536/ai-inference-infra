@@ -221,3 +221,49 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ---- Project-specific rules ----
+
+# macOS
+.DS_Store
+
+# Editor settings
+.vscode/
+
+# C++ / CUDA build artifacts
+*.o
+*.obj
+*.a
+*.out
+*.cubin
+*.fatbin
+CMakeCache.txt
+CMakeFiles/
+cmake-build-*/
+
+# Profiling reports (Nsight Systems / Nsight Compute)
+*.nsys-rep
+*.ncu-rep
+*.qdrep
+*.qdstrm
+*.sqlite
+
+# Model weights and checkpoints
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.gguf
+*.onnx
+models/
+checkpoints/
+
+# Sensitive files
+.env.*
+!.env.example
+*.pem
+*.key
+.netrc
+credentials.json
+.claude/settings.local.json
